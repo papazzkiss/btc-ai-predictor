@@ -1,0 +1,9 @@
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
+tensorflow-cpu
+streamlit
+requests
+plotly
